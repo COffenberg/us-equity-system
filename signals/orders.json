@@ -118,7 +118,7 @@
    "name": "METHODE ELECTRONICS INC",
    "sector": "Technology",
    "price": 11.68,
-   "score": 0.874,
+   "score": 0.873,
    "mktcap_bn": 0.4,
    "why": "value 0.87, momentum 0.75",
    "soon": false,
@@ -129,7 +129,7 @@
    "name": "International Money Express,",
    "sector": "Business services",
    "price": 5.32,
-   "score": 0.872,
+   "score": 0.873,
    "mktcap_bn": 0.2,
    "why": "value 0.90, momentum 0.16",
    "soon": false,
@@ -147,17 +147,6 @@
    "weight": 2.5
   },
   {
-   "ticker": "CLW",
-   "name": "Clearwater Paper Corp",
-   "sector": "Materials",
-   "price": 17.86,
-   "score": 0.87,
-   "mktcap_bn": 0.3,
-   "why": "value 0.96, momentum 0.58",
-   "soon": false,
-   "weight": 2.5
-  },
-  {
    "ticker": "WKC",
    "name": "WORLD KINECT CORP",
    "sector": "Industrials",
@@ -165,6 +154,17 @@
    "score": 0.87,
    "mktcap_bn": 1.9,
    "why": "momentum 0.89, value 0.87",
+   "soon": false,
+   "weight": 2.5
+  },
+  {
+   "ticker": "CLW",
+   "name": "Clearwater Paper Corp",
+   "sector": "Materials",
+   "price": 17.86,
+   "score": 0.869,
+   "mktcap_bn": 0.3,
+   "why": "value 0.96, momentum 0.58",
    "soon": false,
    "weight": 2.5
   },
@@ -257,17 +257,6 @@
    "weight": 2.5
   },
   {
-   "ticker": "XIFR",
-   "name": "XPLR Infrastructure, LP",
-   "sector": "Utilities",
-   "price": 6.51,
-   "score": 0.842,
-   "mktcap_bn": 0.6,
-   "why": "value 0.93, momentum 0.31",
-   "soon": false,
-   "weight": 2.5
-  },
-  {
    "ticker": "BH",
    "name": "Biglari Holdings Inc.",
    "sector": "Consumer discretionary",
@@ -275,6 +264,17 @@
    "score": 0.84,
    "mktcap_bn": 0.1,
    "why": "value 0.92, momentum 0.78",
+   "soon": false,
+   "weight": 2.5
+  },
+  {
+   "ticker": "XIFR",
+   "name": "XPLR Infrastructure, LP",
+   "sector": "Utilities",
+   "price": 6.51,
+   "score": 0.84,
+   "mktcap_bn": 0.6,
+   "why": "value 0.93, momentum 0.31",
    "soon": false,
    "weight": 2.5
   },
@@ -349,7 +349,7 @@
    "name": "FORRESTER RESEARCH, INC.",
    "sector": "Business services",
    "price": 9.46,
-   "score": 0.831,
+   "score": 0.832,
    "mktcap_bn": 0.2,
    "why": "value 0.84, momentum 0.82",
    "soon": false,
@@ -382,7 +382,7 @@
    "name": "AMN HEALTHCARE SERVICES INC",
    "sector": "Business services",
    "price": 31.87,
-   "score": 0.827,
+   "score": 0.826,
    "mktcap_bn": 1.2,
    "why": "value 0.85, momentum 0.82",
    "soon": false,
@@ -393,7 +393,7 @@
    "name": "WhiteHorse Finance, Inc.",
    "sector": "Other",
    "price": 8.07,
-   "score": 0.821,
+   "score": 0.822,
    "mktcap_bn": 0.2,
    "why": "momentum 0.88, value 0.83",
    "soon": false,
@@ -407,17 +407,6 @@
    "score": 0.82,
    "mktcap_bn": 0.5,
    "why": "momentum 0.99, value 0.76",
-   "soon": false,
-   "weight": 2.5
-  },
-  {
-   "ticker": "PSEC",
-   "name": "PROSPECT CAPITAL CORP",
-   "sector": "Other",
-   "price": 1.26,
-   "score": 0.818,
-   "mktcap_bn": 0.6,
-   "why": "value 0.97, momentum 0.10",
    "soon": false,
    "weight": 2.5
   },
@@ -442,15 +431,26 @@
    "why": "momentum 0.96, value 0.75",
    "soon": false,
    "weight": 2.5
+  },
+  {
+   "ticker": "ARDT",
+   "name": "Ardent Health, Inc.",
+   "sector": "Healthcare services",
+   "price": 15.81,
+   "score": 0.816,
+   "mktcap_bn": 2.2,
+   "why": "momentum 0.86, value 0.85",
+   "soon": false,
+   "weight": 2.5
   }
  ],
  "prev_date": "2026-11-17",
  "adds": [
   "AMN",
+  "ARDT",
   "BV",
   "DOLE",
   "MIR",
-  "PSEC",
   "SHOE",
   "WHF",
   "XIFR"
