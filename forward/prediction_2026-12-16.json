@@ -1,0 +1,1051 @@
+{
+ "benchmark_prices": {
+  "IWM": 256.57,
+  "QQQ": 626.53,
+  "SPY": 688.57
+ },
+ "benchmarks": [
+  "SPY",
+  "QQQ",
+  "IWM"
+ ],
+ "date": "2026-12-16",
+ "lists": {
+  "COMBINED": [
+   {
+    "adj_close": 8.02,
+    "price": 8.02,
+    "score": 0.9136,
+    "sector": "Banks",
+    "ticker": "BCBP"
+   },
+   {
+    "adj_close": 5.68,
+    "price": 5.68,
+    "score": 0.906,
+    "sector": "Technology",
+    "ticker": "MEI"
+   },
+   {
+    "adj_close": 50.64,
+    "price": 50.64,
+    "score": 0.8972,
+    "sector": "Energy",
+    "ticker": "DK"
+   },
+   {
+    "adj_close": 13.82,
+    "price": 13.82,
+    "score": 0.8958,
+    "sector": "Technology",
+    "ticker": "DXC"
+   },
+   {
+    "adj_close": 16.54,
+    "price": 16.54,
+    "score": 0.8923,
+    "sector": "Materials",
+    "ticker": "CLW"
+   },
+   {
+    "adj_close": 7.58,
+    "price": 7.58,
+    "score": 0.8902,
+    "sector": "Materials",
+    "ticker": "BOOM"
+   },
+   {
+    "adj_close": 7.3,
+    "price": 7.3,
+    "score": 0.8864,
+    "sector": "Banks",
+    "ticker": "OPHC"
+   },
+   {
+    "adj_close": 32.49,
+    "price": 32.49,
+    "score": 0.8858,
+    "sector": "Energy",
+    "ticker": "SMC"
+   },
+   {
+    "adj_close": 41.0,
+    "price": 41.0,
+    "score": 0.8817,
+    "sector": "Technology",
+    "ticker": "SCSC"
+   },
+   {
+    "adj_close": 33.32,
+    "price": 33.32,
+    "score": 0.8799,
+    "sector": "Consumer discretionary",
+    "ticker": "VLGEA"
+   },
+   {
+    "adj_close": 8.76,
+    "price": 8.76,
+    "score": 0.8739,
+    "sector": "Banks",
+    "ticker": "MFIN"
+   },
+   {
+    "adj_close": 34.77,
+    "price": 34.77,
+    "score": 0.8734,
+    "sector": "Industrials",
+    "ticker": "WKC"
+   },
+   {
+    "adj_close": 6.63,
+    "price": 6.63,
+    "score": 0.8677,
+    "sector": "Real estate",
+    "ticker": "CIM"
+   },
+   {
+    "adj_close": 35.31,
+    "price": 35.31,
+    "score": 0.866,
+    "sector": "Consumer staples",
+    "ticker": "SENEA"
+   },
+   {
+    "adj_close": 5.17,
+    "price": 5.17,
+    "score": 0.8634,
+    "sector": "Financial other",
+    "ticker": "NAVI"
+   },
+   {
+    "adj_close": 5.19,
+    "price": 5.19,
+    "score": 0.8607,
+    "sector": "Business services",
+    "ticker": "IMXI"
+   },
+   {
+    "adj_close": 36.21,
+    "price": 36.21,
+    "score": 0.858,
+    "sector": "Consumer discretionary",
+    "ticker": "BDL"
+   },
+   {
+    "adj_close": 5.13,
+    "price": 5.13,
+    "score": 0.8579,
+    "sector": "Utilities",
+    "ticker": "XIFR"
+   },
+   {
+    "adj_close": 18.2,
+    "price": 18.2,
+    "score": 0.8567,
+    "sector": "Medical devices",
+    "ticker": "MIR"
+   },
+   {
+    "adj_close": 8.02,
+    "price": 8.02,
+    "score": 0.8564,
+    "sector": "Technology",
+    "ticker": "VYX"
+   },
+   {
+    "adj_close": 6.0,
+    "price": 6.0,
+    "score": 0.8561,
+    "sector": "Technology",
+    "ticker": "BMBL"
+   },
+   {
+    "adj_close": 24.47,
+    "price": 24.47,
+    "score": 0.854,
+    "sector": "Transport",
+    "ticker": "PAGP"
+   },
+   {
+    "adj_close": 7.31,
+    "price": 7.31,
+    "score": 0.853,
+    "sector": "Media & telecom",
+    "ticker": "GTN"
+   },
+   {
+    "adj_close": 8.66,
+    "price": 8.66,
+    "score": 0.8498,
+    "sector": "Media & telecom",
+    "ticker": "AMCX"
+   },
+   {
+    "adj_close": 9.72,
+    "price": 9.72,
+    "score": 0.8486,
+    "sector": "Consumer discretionary",
+    "ticker": "JILL"
+   },
+   {
+    "adj_close": 17.67,
+    "price": 17.67,
+    "score": 0.8468,
+    "sector": "Industrials",
+    "ticker": "GENC"
+   },
+   {
+    "adj_close": 6.57,
+    "price": 6.57,
+    "score": 0.8449,
+    "sector": "Industrials",
+    "ticker": "LCUT"
+   },
+   {
+    "adj_close": 29.14,
+    "price": 29.14,
+    "score": 0.8431,
+    "sector": "Biotech & pharma",
+    "ticker": "SUPN"
+   },
+   {
+    "adj_close": 23.53,
+    "price": 23.53,
+    "score": 0.8423,
+    "sector": "Transport",
+    "ticker": "ULH"
+   },
+   {
+    "adj_close": 17.18,
+    "price": 17.18,
+    "score": 0.8422,
+    "sector": "Healthcare services",
+    "ticker": "ARDT"
+   },
+   {
+    "adj_close": 13.73,
+    "price": 13.73,
+    "score": 0.8414,
+    "sector": "Consumer staples",
+    "ticker": "DOLE"
+   },
+   {
+    "adj_close": 24.22,
+    "price": 24.22,
+    "score": 0.8399,
+    "sector": "Materials",
+    "ticker": "ROCK"
+   },
+   {
+    "adj_close": 3.6,
+    "price": 3.6,
+    "score": 0.8364,
+    "sector": "Materials",
+    "ticker": "COTY"
+   },
+   {
+    "adj_close": 10.71,
+    "price": 10.71,
+    "score": 0.8327,
+    "sector": "Biotech & pharma",
+    "ticker": "TRLV"
+   },
+   {
+    "adj_close": 7.39,
+    "price": 7.39,
+    "score": 0.8321,
+    "sector": "Biotech & pharma",
+    "ticker": "QDEL"
+   },
+   {
+    "adj_close": 28.22,
+    "price": 28.22,
+    "score": 0.8316,
+    "sector": "Banks",
+    "ticker": "RM"
+   },
+   {
+    "adj_close": 31.97,
+    "price": 31.97,
+    "score": 0.8311,
+    "sector": "Materials",
+    "ticker": "WS"
+   },
+   {
+    "adj_close": 30.1,
+    "price": 30.1,
+    "score": 0.8269,
+    "sector": "Business services",
+    "ticker": "AMN"
+   },
+   {
+    "adj_close": 60.97,
+    "price": 60.97,
+    "score": 0.8267,
+    "sector": "Industrials",
+    "ticker": "THO"
+   },
+   {
+    "adj_close": 12.96,
+    "price": 12.96,
+    "score": 0.8254,
+    "sector": "Medical devices",
+    "ticker": "IART"
+   }
+  ],
+  "CORE": [
+   {
+    "adj_close": 3.4,
+    "price": 3.4,
+    "score": 0.9966,
+    "sector": "Banks",
+    "ticker": "FMCC"
+   },
+   {
+    "adj_close": 3.44,
+    "price": 3.44,
+    "score": 0.9966,
+    "sector": "Banks",
+    "ticker": "FNMA"
+   },
+   {
+    "adj_close": 2.16,
+    "price": 2.16,
+    "score": 0.9796,
+    "sector": "Materials",
+    "ticker": "OEC"
+   },
+   {
+    "adj_close": 1.11,
+    "price": 1.11,
+    "score": 0.9686,
+    "sector": "Other",
+    "ticker": "PSEC"
+   },
+   {
+    "adj_close": 1.02,
+    "price": 1.02,
+    "score": 0.9668,
+    "sector": "Business services",
+    "ticker": "KLC"
+   },
+   {
+    "adj_close": 2.44,
+    "price": 2.44,
+    "score": 0.9665,
+    "sector": "Technology",
+    "ticker": "SSTK"
+   },
+   {
+    "adj_close": 18.2,
+    "price": 18.2,
+    "score": 0.9628,
+    "sector": "Medical devices",
+    "ticker": "MIR"
+   },
+   {
+    "adj_close": 35.31,
+    "price": 35.31,
+    "score": 0.9626,
+    "sector": "Consumer staples",
+    "ticker": "SENEA"
+   },
+   {
+    "adj_close": 7.39,
+    "price": 7.39,
+    "score": 0.96,
+    "sector": "Biotech & pharma",
+    "ticker": "QDEL"
+   },
+   {
+    "adj_close": 3.7,
+    "price": 3.7,
+    "score": 0.9581,
+    "sector": "Materials",
+    "ticker": "FMC"
+   },
+   {
+    "adj_close": 16.54,
+    "price": 16.54,
+    "score": 0.9565,
+    "sector": "Materials",
+    "ticker": "CLW"
+   },
+   {
+    "adj_close": 2.34,
+    "price": 2.34,
+    "score": 0.9549,
+    "sector": "Financial other",
+    "ticker": "RILY"
+   },
+   {
+    "adj_close": 51.67,
+    "price": 51.67,
+    "score": 0.9518,
+    "sector": "Business services",
+    "ticker": "UHAL"
+   },
+   {
+    "adj_close": 3.82,
+    "price": 3.82,
+    "score": 0.9483,
+    "sector": "Business services",
+    "ticker": "TTEC"
+   },
+   {
+    "adj_close": 19.76,
+    "price": 19.76,
+    "score": 0.9462,
+    "sector": "Banks",
+    "ticker": "INBK"
+   },
+   {
+    "adj_close": 10.1,
+    "price": 10.1,
+    "score": 0.9431,
+    "sector": "Consumer staples",
+    "ticker": "MED"
+   },
+   {
+    "adj_close": 5.13,
+    "price": 5.13,
+    "score": 0.9407,
+    "sector": "Utilities",
+    "ticker": "XIFR"
+   },
+   {
+    "adj_close": 8.76,
+    "price": 8.76,
+    "score": 0.9405,
+    "sector": "Banks",
+    "ticker": "MFIN"
+   },
+   {
+    "adj_close": 33.32,
+    "price": 33.32,
+    "score": 0.9398,
+    "sector": "Consumer discretionary",
+    "ticker": "VLGEA"
+   },
+   {
+    "adj_close": 4.95,
+    "price": 4.95,
+    "score": 0.9394,
+    "sector": "Other",
+    "ticker": "CION"
+   },
+   {
+    "adj_close": 24.47,
+    "price": 24.47,
+    "score": 0.9393,
+    "sector": "Transport",
+    "ticker": "PAGP"
+   },
+   {
+    "adj_close": 12.91,
+    "price": 12.91,
+    "score": 0.9383,
+    "sector": "Industrials",
+    "ticker": "ADNT"
+   },
+   {
+    "adj_close": 10.13,
+    "price": 10.13,
+    "score": 0.9372,
+    "sector": "Banks",
+    "ticker": "GDOT"
+   },
+   {
+    "adj_close": 4.445,
+    "price": 4.445,
+    "score": 0.9318,
+    "sector": "Technology",
+    "ticker": "MBLY"
+   },
+   {
+    "adj_close": 10.15,
+    "price": 10.15,
+    "score": 0.93,
+    "sector": "Biotech & pharma",
+    "ticker": "NATR"
+   },
+   {
+    "adj_close": 6.63,
+    "price": 6.63,
+    "score": 0.9296,
+    "sector": "Real estate",
+    "ticker": "CIM"
+   },
+   {
+    "adj_close": 6.59,
+    "price": 6.59,
+    "score": 0.9295,
+    "sector": "Medical devices",
+    "ticker": "LAKE"
+   },
+   {
+    "adj_close": 13.82,
+    "price": 13.82,
+    "score": 0.9291,
+    "sector": "Technology",
+    "ticker": "DXC"
+   },
+   {
+    "adj_close": 2.1,
+    "price": 2.1,
+    "score": 0.9281,
+    "sector": "Technology",
+    "ticker": "CLVT"
+   },
+   {
+    "adj_close": 5.68,
+    "price": 5.68,
+    "score": 0.9258,
+    "sector": "Technology",
+    "ticker": "MEI"
+   },
+   {
+    "adj_close": 4.04,
+    "price": 4.04,
+    "score": 0.9202,
+    "sector": "Consumer staples",
+    "ticker": "FLO"
+   },
+   {
+    "adj_close": 5.17,
+    "price": 5.17,
+    "score": 0.9195,
+    "sector": "Financial other",
+    "ticker": "NAVI"
+   },
+   {
+    "adj_close": 7.29,
+    "price": 7.29,
+    "score": 0.9187,
+    "sector": "Healthcare services",
+    "ticker": "AHCO"
+   },
+   {
+    "adj_close": 1.77,
+    "price": 1.77,
+    "score": 0.9186,
+    "sector": "Technology",
+    "ticker": "TBLA"
+   },
+   {
+    "adj_close": 28.22,
+    "price": 28.22,
+    "score": 0.9178,
+    "sector": "Banks",
+    "ticker": "RM"
+   },
+   {
+    "adj_close": 19.06,
+    "price": 19.06,
+    "score": 0.9152,
+    "sector": "Insurance",
+    "ticker": "FG"
+   },
+   {
+    "adj_close": 18.29,
+    "price": 18.29,
+    "score": 0.9139,
+    "sector": "Biotech & pharma",
+    "ticker": "USNA"
+   },
+   {
+    "adj_close": 5.85,
+    "price": 5.85,
+    "score": 0.9129,
+    "sector": "Other",
+    "ticker": "RWAY"
+   },
+   {
+    "adj_close": 7.13,
+    "price": 7.13,
+    "score": 0.9128,
+    "sector": "Real estate",
+    "ticker": "HPP"
+   },
+   {
+    "adj_close": 6.25,
+    "price": 6.25,
+    "score": 0.9128,
+    "sector": "Other",
+    "ticker": "NMFC"
+   }
+  ],
+  "READACROSS": [
+   {
+    "adj_close": 60.97,
+    "price": 60.97,
+    "score": 0.8267,
+    "sector": "Industrials",
+    "ticker": "THO"
+   },
+   {
+    "adj_close": 6.59,
+    "price": 6.59,
+    "score": 0.7915,
+    "sector": "Medical devices",
+    "ticker": "LAKE"
+   },
+   {
+    "adj_close": 31.75,
+    "price": 31.75,
+    "score": 0.727,
+    "sector": "Technology",
+    "ticker": "NAVN"
+   },
+   {
+    "adj_close": 58.225,
+    "price": 58.225,
+    "score": 0.709,
+    "sector": "Medical devices",
+    "ticker": "COO"
+   },
+   {
+    "adj_close": 149.03,
+    "price": 149.03,
+    "score": 0.7002,
+    "sector": "Technology",
+    "ticker": "SAIC"
+   },
+   {
+    "adj_close": 16.53,
+    "price": 16.53,
+    "score": 0.696,
+    "sector": "Technology",
+    "ticker": "PD"
+   },
+   {
+    "adj_close": 14.28,
+    "price": 14.28,
+    "score": 0.6771,
+    "sector": "Materials",
+    "ticker": "NX"
+   },
+   {
+    "adj_close": 71.33,
+    "price": 71.33,
+    "score": 0.6686,
+    "sector": "Technology",
+    "ticker": "TTAN"
+   },
+   {
+    "adj_close": 5.67,
+    "price": 5.67,
+    "score": 0.6594,
+    "sector": "Technology",
+    "ticker": "CXM"
+   },
+   {
+    "adj_close": 42.64,
+    "price": 42.64,
+    "score": 0.658,
+    "sector": "Technology",
+    "ticker": "HPE"
+   },
+   {
+    "adj_close": 9.205,
+    "price": 9.205,
+    "score": 0.6483,
+    "sector": "Industrials",
+    "ticker": "BBCP"
+   },
+   {
+    "adj_close": 33.76,
+    "price": 33.76,
+    "score": 0.6464,
+    "sector": "Materials",
+    "ticker": "REX"
+   },
+   {
+    "adj_close": 6.99,
+    "price": 6.99,
+    "score": 0.625,
+    "sector": "Technology",
+    "ticker": "YEXT"
+   },
+   {
+    "adj_close": 298.3,
+    "price": 298.3,
+    "score": 0.6198,
+    "sector": "Technology",
+    "ticker": "DELL"
+   },
+   {
+    "adj_close": 17.19,
+    "price": 17.19,
+    "score": 0.6196,
+    "sector": "Technology",
+    "ticker": "NCNO"
+   },
+   {
+    "adj_close": 26.84,
+    "price": 26.84,
+    "score": 0.5894,
+    "sector": "Industrials",
+    "ticker": "MOV"
+   },
+   {
+    "adj_close": 44.82,
+    "price": 44.82,
+    "score": 0.5877,
+    "sector": "Technology",
+    "ticker": "BOX"
+   },
+   {
+    "adj_close": 9.04,
+    "price": 9.04,
+    "score": 0.5812,
+    "sector": "Technology",
+    "ticker": "PATH"
+   },
+   {
+    "adj_close": 27.34,
+    "price": 27.34,
+    "score": 0.5789,
+    "sector": "Technology",
+    "ticker": "HPQ"
+   },
+   {
+    "adj_close": 24.22,
+    "price": 24.22,
+    "score": 0.5769,
+    "sector": "Technology",
+    "ticker": "SAIL"
+   },
+   {
+    "adj_close": 175.58,
+    "price": 175.58,
+    "score": 0.5761,
+    "sector": "Medical devices",
+    "ticker": "A"
+   },
+   {
+    "adj_close": 161.1,
+    "price": 161.1,
+    "score": 0.5737,
+    "sector": "Technology",
+    "ticker": "CRM"
+   },
+   {
+    "adj_close": 22.48,
+    "price": 22.48,
+    "score": 0.5726,
+    "sector": "Technology",
+    "ticker": "OOMA"
+   },
+   {
+    "adj_close": 206.54,
+    "price": 206.54,
+    "score": 0.5677,
+    "sector": "Technology",
+    "ticker": "OKTA"
+   },
+   {
+    "adj_close": 231.75,
+    "price": 231.75,
+    "score": 0.5675,
+    "sector": "Technology",
+    "ticker": "CRWD"
+   }
+  ],
+  "SKEW": [
+   {
+    "adj_close": 8.02,
+    "price": 8.02,
+    "score": 0.912,
+    "sector": "Banks",
+    "ticker": "BCBP"
+   },
+   {
+    "adj_close": 32.49,
+    "price": 32.49,
+    "score": 0.9105,
+    "sector": "Energy",
+    "ticker": "SMC"
+   },
+   {
+    "adj_close": 50.64,
+    "price": 50.64,
+    "score": 0.904,
+    "sector": "Energy",
+    "ticker": "DK"
+   },
+   {
+    "adj_close": 7.3,
+    "price": 7.3,
+    "score": 0.9013,
+    "sector": "Banks",
+    "ticker": "OPHC"
+   },
+   {
+    "adj_close": 36.21,
+    "price": 36.21,
+    "score": 0.8947,
+    "sector": "Consumer discretionary",
+    "ticker": "BDL"
+   },
+   {
+    "adj_close": 5.68,
+    "price": 5.68,
+    "score": 0.8928,
+    "sector": "Technology",
+    "ticker": "MEI"
+   },
+   {
+    "adj_close": 9.72,
+    "price": 9.72,
+    "score": 0.885,
+    "sector": "Consumer discretionary",
+    "ticker": "JILL"
+   },
+   {
+    "adj_close": 7.58,
+    "price": 7.58,
+    "score": 0.8835,
+    "sector": "Materials",
+    "ticker": "BOOM"
+   },
+   {
+    "adj_close": 41.0,
+    "price": 41.0,
+    "score": 0.8795,
+    "sector": "Technology",
+    "ticker": "SCSC"
+   },
+   {
+    "adj_close": 34.77,
+    "price": 34.77,
+    "score": 0.8743,
+    "sector": "Industrials",
+    "ticker": "WKC"
+   },
+   {
+    "adj_close": 29.14,
+    "price": 29.14,
+    "score": 0.8742,
+    "sector": "Biotech & pharma",
+    "ticker": "SUPN"
+   },
+   {
+    "adj_close": 13.82,
+    "price": 13.82,
+    "score": 0.8736,
+    "sector": "Technology",
+    "ticker": "DXC"
+   },
+   {
+    "adj_close": 6.0,
+    "price": 6.0,
+    "score": 0.8675,
+    "sector": "Technology",
+    "ticker": "BMBL"
+   },
+   {
+    "adj_close": 27.83,
+    "price": 27.83,
+    "score": 0.8667,
+    "sector": "Industrials",
+    "ticker": "HBB"
+   },
+   {
+    "adj_close": 17.67,
+    "price": 17.67,
+    "score": 0.8662,
+    "sector": "Industrials",
+    "ticker": "GENC"
+   },
+   {
+    "adj_close": 10.71,
+    "price": 10.71,
+    "score": 0.8658,
+    "sector": "Biotech & pharma",
+    "ticker": "TRLV"
+   },
+   {
+    "adj_close": 17.18,
+    "price": 17.18,
+    "score": 0.8642,
+    "sector": "Healthcare services",
+    "ticker": "ARDT"
+   },
+   {
+    "adj_close": 31.97,
+    "price": 31.97,
+    "score": 0.8607,
+    "sector": "Materials",
+    "ticker": "WS"
+   },
+   {
+    "adj_close": 23.53,
+    "price": 23.53,
+    "score": 0.8602,
+    "sector": "Transport",
+    "ticker": "ULH"
+   },
+   {
+    "adj_close": 9.78,
+    "price": 9.78,
+    "score": 0.8555,
+    "sector": "Banks",
+    "ticker": "OPRT"
+   },
+   {
+    "adj_close": 10.79,
+    "price": 10.79,
+    "score": 0.8551,
+    "sector": "Energy",
+    "ticker": "BKV"
+   },
+   {
+    "adj_close": 21.82,
+    "price": 21.82,
+    "score": 0.8501,
+    "sector": "Industrials",
+    "ticker": "MTW"
+   },
+   {
+    "adj_close": 16.54,
+    "price": 16.54,
+    "score": 0.8494,
+    "sector": "Materials",
+    "ticker": "CLW"
+   },
+   {
+    "adj_close": 13.73,
+    "price": 13.73,
+    "score": 0.8456,
+    "sector": "Consumer staples",
+    "ticker": "DOLE"
+   },
+   {
+    "adj_close": 33.32,
+    "price": 33.32,
+    "score": 0.8399,
+    "sector": "Consumer discretionary",
+    "ticker": "VLGEA"
+   },
+   {
+    "adj_close": 3.6,
+    "price": 3.6,
+    "score": 0.8389,
+    "sector": "Materials",
+    "ticker": "COTY"
+   },
+   {
+    "adj_close": 42.31,
+    "price": 42.31,
+    "score": 0.837,
+    "sector": "Industrials",
+    "ticker": "WEYS"
+   },
+   {
+    "adj_close": 24.22,
+    "price": 24.22,
+    "score": 0.8341,
+    "sector": "Materials",
+    "ticker": "ROCK"
+   },
+   {
+    "adj_close": 9.52,
+    "price": 9.52,
+    "score": 0.8333,
+    "sector": "Industrials",
+    "ticker": "WNC"
+   },
+   {
+    "adj_close": 5.19,
+    "price": 5.19,
+    "score": 0.8321,
+    "sector": "Business services",
+    "ticker": "IMXI"
+   },
+   {
+    "adj_close": 8.02,
+    "price": 8.02,
+    "score": 0.8307,
+    "sector": "Technology",
+    "ticker": "VYX"
+   },
+   {
+    "adj_close": 8.76,
+    "price": 8.76,
+    "score": 0.8295,
+    "sector": "Banks",
+    "ticker": "MFIN"
+   },
+   {
+    "adj_close": 30.8,
+    "price": 30.8,
+    "score": 0.8269,
+    "sector": "Other",
+    "ticker": "UPBD"
+   },
+   {
+    "adj_close": 6.63,
+    "price": 6.63,
+    "score": 0.8265,
+    "sector": "Real estate",
+    "ticker": "CIM"
+   },
+   {
+    "adj_close": 5.17,
+    "price": 5.17,
+    "score": 0.8261,
+    "sector": "Financial other",
+    "ticker": "NAVI"
+   },
+   {
+    "adj_close": 9.13,
+    "price": 9.13,
+    "score": 0.8259,
+    "sector": "Consumer staples",
+    "ticker": "BV"
+   },
+   {
+    "adj_close": 9.625,
+    "price": 9.625,
+    "score": 0.8246,
+    "sector": "Consumer discretionary",
+    "ticker": "BLMN"
+   },
+   {
+    "adj_close": 11.58,
+    "price": 11.58,
+    "score": 0.8234,
+    "sector": "Media & telecom",
+    "ticker": "LBTYA"
+   },
+   {
+    "adj_close": 6.89,
+    "price": 6.89,
+    "score": 0.8228,
+    "sector": "Energy",
+    "ticker": "MNR"
+   },
+   {
+    "adj_close": 74.66,
+    "price": 74.66,
+    "score": 0.8228,
+    "sector": "Materials",
+    "ticker": "IOSP"
+   }
+  ]
+ },
+ "n_signals": 2,
+ "rules": {
+  "horizon_days": [
+   21,
+   63,
+   126,
+   252
+  ],
+  "no_survivorship_edit": "entries are never removed, including delistings",
+  "rebalance": "not yet decided -- track buy-and-hold from this date"
+ },
+ "sha256": "cebb6d3756c6451d",
+ "universe_scored": 2440
+}
